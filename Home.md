@@ -35,7 +35,7 @@ player: lvl, exp
 
 Battle:
 the dragon has HP,
-the magic dragon has HP, mana points (MP)
+the magic dragon has HP, mana points (MP)  
 attacks: attack, magic attack
 
 
