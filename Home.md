@@ -25,7 +25,7 @@ Shop:
 You can buy here for gold all dragons but you must have required lvl of dragon based on player lvl, so player lvl 10 then you can buy dragon lvl 10
 The currency rate varies between 3 and 4
 for example the dragon costs 120 gold
-so then the price is between 120*3 and 120*4  (360-480) gold
+so then the price is between 120 * 3 and 120 * 4  (360-480) gold
 
 
 
