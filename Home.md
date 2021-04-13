@@ -1,6 +1,6 @@
-Welcome to the RPGather wiki!
-Title: RPGather
-Subtitle: From white to black
+# Welcome to the RPGather wiki!  
+## Title: RPGather  
+### Subtitle: From white to black  
 Description: colorful collectable card game with RPG elements
 You have the player character (Dragon Master)
 This player not acting in battles
