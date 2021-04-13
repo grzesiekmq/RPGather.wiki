@@ -18,7 +18,7 @@ Magic dragons are only on even levels
 
 You can drop dragons from battles
 
-At start you have white dragon 
+At start you have white dragon   
 Finish game when collect all dragons and last dragon is black dragon
 
 Shop:
